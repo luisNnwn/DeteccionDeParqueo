@@ -1,0 +1,19 @@
+{
+  "analysis_interval_s": 120,
+  "force_refresh_s": 60,
+  "change_threshold": 3.0,
+  "confirm_frames": 2,
+  "yolo_enabled": true,
+  "yolo_model": "yolo11m.pt",
+  "yolo_target_px": 38,
+  "yolo_scales": 2,
+  "yolo_conf": 0.25,
+  "yolo_conf_weak": 0.08,
+  "yolo_overlap": 0.25,
+  "shadow_filter": true,
+  "shadow_p50": 0.6,
+  "shadow_edge": 0.035,
+  "shadow_keep_conf": 0.85,
+  "opencv_rescue": false,
+  "settings_version": 6
+}

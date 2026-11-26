@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "18/11/2026 11:13:06",
+    "file": "WhatsApp Image 2026-11-18 at 11.00.05 AM.jpeg",
+    "occupied": 12,
+    "available": 9
+  },
+  {
+    "timestamp": "18/11/2026 11:24:55",
+    "file": "WhatsApp Image 2026-11-18 at 11.00.05 AM.jpeg",
+    "occupied": 18,
+    "available": 3
+  },
+  {
+    "timestamp": "18/11/2026 11:26:53",
+    "file": "WhatsApp Image 2026-11-18 at 11.26.18 AM.jpeg",
+    "occupied": 14,
+    "available": 7
+  },
+  {
+    "timestamp": "18/11/2026 11:49:53",
+    "file": "WhatsApp Image 2026-11-18 at 11.26.18 AM.jpeg",
+    "occupied": 14,
+    "available": 7
+  }
+]
